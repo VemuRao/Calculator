@@ -6,7 +6,7 @@ st.title("Calculator App")
 st.write("This app connects to a FastAPI calculator service.")
 
 #api_url = "http://localhost:9323"
-api_url = "https://api-example-j6mf.onrender.com/docs"
+api_url = "https://api-example-j6mf.onrender.com"
 
 # Initialize session state to store the calculator display and current operation
 if 'display' not in st.session_state:
